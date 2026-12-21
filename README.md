@@ -1,5 +1,3 @@
-<img width="370" height="444" alt="Screenshot 2026-12-20 190332" src="https://github.com/user-attachments/assets/98017825-c335-4b2e-beec-c93938d6f014" />
-<img width="374" height="446" alt="Screenshot 2026-12-20 184404" src="https://github.com/user-attachments/assets/ff73f60e-a8a2-4713-ba3f-1a67e3410eae" />
 
 # Chess Game
 
@@ -9,6 +7,7 @@ A chess game built with Python using the CMU Graphics library, featuring a bot o
 <img width="371" height="447" alt="Screenshot 2026-12-20 190320" src="https://github.com/user-attachments/assets/0dd7fce7-c83a-4abf-b124-830466a0e58e" />
 <img width="370" height="444" alt="Screenshot 2026-12-20 190332" src="https://github.com/user-attachments/assets/38dbf68e-c341-4e33-85fa-3c9e0bd140e7" />
 <img width="366" height="447" alt="Screenshot 2026-12-20 190349" src="https://github.com/user-attachments/assets/4b55746e-ec69-40c4-a366-ac69e6dfbd97" />
+<img width="374" height="446" alt="Screenshot 2026-12-20 184404" src="https://github.com/user-attachments/assets/ff73f60e-a8a2-4713-ba3f-1a67e3410eae" />
 <img width="366" height="447" alt="Screenshot 2026-12-20 190349" src="https://github.com/user-attachments/assets/8c48a370-5e53-4ea7-a368-49920d08ff4c" />
 ## How to Play
 
