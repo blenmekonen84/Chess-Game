@@ -90,3 +90,11 @@ Chess-Game/
 3. Run the game: `python main.py`
 
 ## Have Fun! ♔
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/chess-start.png" alt="Start screen" width="30%">
+  <img src="screenshots/chess-move.png" alt="Selecting a piece shows its possible moves" width="30%">
+  <img src="screenshots/chess-midgame.png" alt="Game in progress against the bot" width="30%">
+</p>
